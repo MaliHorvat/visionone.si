@@ -675,26 +675,13 @@ export const SOFTWARE: Record<Locale, SoftwareCopy> = { sl, en, de, it, hr };
 
 /** Povezave do živih aplikacij in izvorne kode. */
 export const SOFTWARE_LINKS: Record<SoftwareId, { open?: string; page?: string; image?: string; wide?: boolean }> = {
-  portal: { page: "/produkti/portal", open: "https://portal.visionone.si", image: "/img/portal/danes-light.webp" },
-  vms: { open: "https://vms.visionone.si", image: "/img/sw/vms-view.webp" },
-  esp32: { open: "https://vms.visionone.si/view/", image: "/img/sw/vms-esp32.webp" },
-  anketa: {
-    page: "/produkti/anketa",
-    open: "https://anketa.visionone.si",
-    image: "/img/sw/anketa.webp",
-  },
-  poroka: {
-    open: "https://porocni-organizator.visionone.si",
-    image: "/img/sw/poroka.webp",
-  },
-  securitydesk: {
-    open: "https://securitydesk.visionone.si",
-    image: "/img/sw/securitydesk.webp",
-  },
-  servis: {
-    open: "https://status-servisov.visionone.si",
-    image: "/img/sw/servis.webp",
-  },
+  portal: { page: "/produkti/portal", image: "/img/sw/portal.webp" },
+  vms: { image: "/img/sw/vms.webp" },
+  esp32: { image: "/img/sw/esp32.webp" },
+  anketa: { page: "/produkti/anketa", open: "https://anketa.visionone.si", image: "/img/sw/anketa.webp" },
+  poroka: { open: "https://porocni-organizator.visionone.si", image: "/img/sw/poroka.webp" },
+  securitydesk: { image: "/img/sw/securitydesk.webp" },
+  servis: { image: "/img/sw/servis.webp" },
   frizer: { image: "/img/sw/frizer.webp" },
   smarthome: { image: "/img/sw/smart-home.webp" },
   blagajna: { image: "/img/sw/blagajna.webp" },
