@@ -17,7 +17,6 @@ export type SoftwareCopy = {
   title: string;
   lead: string;
   open: string;
-  source: string;
   more: string;
   openSource: string;
   items: SoftwareItem[];
@@ -37,7 +36,6 @@ const sl: SoftwareCopy = {
   lead:
     "Poleg montaže razvijamo programsko opremo: orodja, s katerimi sami delamo, rešitve za stranke in projekte z odprto kodo. Če potrebujete spletno aplikacijo ali orodje po meri, nam pišite.",
   open: "Odprite",
-  source: "Izvorna koda",
   more: "Več",
   openSource: "Odprta koda",
   items: [
@@ -174,7 +172,6 @@ const en: SoftwareCopy = {
   lead:
     "Besides installation we build software: tools we use ourselves, solutions for customers and open-source projects. If you need a web application or a custom tool, get in touch.",
   open: "Open",
-  source: "Source code",
   more: "More",
   openSource: "Open source",
   items: [
@@ -305,7 +302,6 @@ const de: SoftwareCopy = {
   lead:
     "Neben der Montage entwickeln wir Software: Werkzeuge für unsere eigene Arbeit, Lösungen für Kunden und Open-Source-Projekte. Brauchen Sie eine Webanwendung oder ein Werkzeug nach Maß, schreiben Sie uns.",
   open: "Öffnen",
-  source: "Quellcode",
   more: "Mehr",
   openSource: "Open Source",
   items: [
@@ -431,7 +427,6 @@ const it: SoftwareCopy = {
   lead:
     "Oltre alle installazioni sviluppiamo software: strumenti che usiamo noi stessi, soluzioni per i clienti e progetti open source. Se vi serve un'applicazione web o uno strumento su misura, scriveteci.",
   open: "Apri",
-  source: "Codice sorgente",
   more: "Scopri",
   openSource: "Open source",
   items: [
@@ -557,7 +552,6 @@ const hr: SoftwareCopy = {
   lead:
     "Uz montažu razvijamo softver: alate kojima sami radimo, rješenja za klijente i projekte otvorenog koda. Ako trebate web aplikaciju ili alat po mjeri, javite nam se.",
   open: "Otvorite",
-  source: "Izvorni kod",
   more: "Više",
   openSource: "Otvoreni kod",
   items: [
@@ -680,32 +674,28 @@ const hr: SoftwareCopy = {
 export const SOFTWARE: Record<Locale, SoftwareCopy> = { sl, en, de, it, hr };
 
 /** Povezave do živih aplikacij in izvorne kode. */
-export const SOFTWARE_LINKS: Record<SoftwareId, { open?: string; source?: string; page?: string; image?: string; wide?: boolean }> = {
+export const SOFTWARE_LINKS: Record<SoftwareId, { open?: string; page?: string; image?: string; wide?: boolean }> = {
   portal: { page: "/produkti/portal", open: "https://portal.visionone.si", image: "/img/portal/danes-light.webp" },
   vms: { open: "https://vms.visionone.si", image: "/img/sw/vms-view.webp" },
   esp32: { open: "https://vms.visionone.si/view/", image: "/img/sw/vms-esp32.webp" },
   anketa: {
     page: "/produkti/anketa",
     open: "https://anketa.visionone.si",
-    source: "https://github.com/MaliHorvat/anonymous-burnout-tracker",
     image: "/img/sw/anketa.webp",
   },
   poroka: {
     open: "https://porocni-organizator.visionone.si",
-    source: "https://github.com/MaliHorvat/porocni_organizator",
     image: "/img/sw/poroka.webp",
   },
   securitydesk: {
     open: "https://securitydesk.visionone.si",
-    source: "https://github.com/MaliHorvat/SecurityDesk",
     image: "/img/sw/securitydesk.webp",
   },
   servis: {
     open: "https://status-servisov.visionone.si",
-    source: "https://github.com/MaliHorvat/status_servisov",
     image: "/img/sw/servis.webp",
   },
-  frizer: { source: "https://github.com/MaliHorvat/visionone_frizer", image: "/img/sw/frizer.webp" },
-  smarthome: { source: "https://github.com/MaliHorvat/smart-home.visionone.si", image: "/img/sw/smart-home.webp" },
-  blagajna: { source: "https://github.com/MaliHorvat/blagajna.visionone.si", image: "/img/sw/blagajna.webp" },
+  frizer: { image: "/img/sw/frizer.webp" },
+  smarthome: { image: "/img/sw/smart-home.webp" },
+  blagajna: { image: "/img/sw/blagajna.webp" },
 };

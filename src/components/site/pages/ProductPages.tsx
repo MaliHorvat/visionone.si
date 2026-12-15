@@ -30,6 +30,7 @@ export function ProductsPage({ locale }: { locale: Locale }) {
                   <li key={p}>{p}</li>
                 ))}
               </ul>
+              {l.page || l.open ? (
               <div className="s-btns s-mt-l">
                 {l.page ? (
                   <Link className="s-btn s-btn-primary" href={href(locale, l.page)}>
@@ -41,12 +42,8 @@ export function ProductsPage({ locale }: { locale: Locale }) {
                     {t.open} <span className="s-host">{new URL(l.open).host}</span>
                   </a>
                 ) : null}
-                {l.source ? (
-                  <a className="s-btn s-btn-line" href={l.source} target="_blank" rel="noopener">
-                    {t.source}
-                  </a>
-                ) : null}
               </div>
+              ) : null}
             </div>
           );
           return (
@@ -171,9 +168,6 @@ export function SurveyPage({ locale }: { locale: Locale }) {
         <div className="s-btns s-mt-l">
           <a className="s-btn s-btn-primary" href={SURVEY_URL}>
             {t.open}
-          </a>
-          <a className="s-btn s-btn-line" href={SOFTWARE_LINKS.anketa.source} target="_blank" rel="noopener">
-            {getSoftware(locale).source}
           </a>
           <Link className="s-btn s-btn-ghost" href={href(locale, "/kontakt?tema=anketa#povprasevanje")}>
             {t.ask}
