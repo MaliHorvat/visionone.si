@@ -1,6 +1,6 @@
 import type { Locale } from "@/i18n/config";
 
-export type SoftwareId = "portal" | "vms" | "esp32" | "anketa" | "poroka";
+export type SoftwareId = "portal" | "vms" | "esp32" | "anketa" | "poroka" | "securitydesk" | "servis" | "frizer" | "smarthome" | "blagajna";
 
 export type SoftwareItem = {
   id: SoftwareId;
@@ -90,6 +90,71 @@ const sl: SoftwareCopy = {
       points: ["Potrditev udeležbe, izbira menija in alergije", "QR koda za natis na vabila", "Galerija fotografij gostov in pregled odzivov za par"],
       imageAlt: "Poročni organizator: stran para in potrditev udeležbe na telefonu",
     },
+    {
+      id: "securitydesk",
+      name: "SecurityDesk",
+      tag: "Za podjetja v varnostni tehniki",
+      body:
+        "Platforma za podjetja, ki načrtujejo, nameščajo in servisirajo videonadzorne, alarmne, požarne in dostopne sisteme. Stranke, objekti in naprave na enem mestu, tudi v namizni aplikaciji.",
+      points: [
+        "Projektiranje videonadzora, tlorisi in seznam naprav",
+        "Servisni zahtevki, predaja sistema in skladišče",
+        "ConfigVault za konfiguracije in FirmwareGuard za posodobitve",
+      ],
+      imageAlt: "SecurityDesk: nadzorna plošča in seznam naprav v namizni aplikaciji",
+    },
+    {
+      id: "servis",
+      name: "Servisni sledilnik",
+      tag: "Za servisne delavnice",
+      body:
+        "Stranka ob oddaji predmeta dobi povezavo in sama spremlja, kje je popravilo. Delavnica v nadzorni plošči premika status in vpiše ceno, stranka pa dobi SMS, ko je predmet pripravljen.",
+      points: [
+        "Pet korakov od sprejema do prevzema",
+        "Javna stran za sledenje brez prijave",
+        "SMS obvestilo stranki prek Twilio",
+      ],
+      imageAlt: "Servisni sledilnik: nadzorna plošča delavnice in sledenje popravila na telefonu",
+    },
+    {
+      id: "frizer",
+      name: "Naročanje v frizerskem salonu",
+      tag: "Za frizerske salone",
+      body:
+        "Spletna stran salona z naročanjem brez prijave. Stranka izbere frizerja, storitev in prost termin, osebje pa termine pregleduje in ureja v administraciji.",
+      points: [
+        "Več frizerjev z lastnimi storitvami in delovnim časom",
+        "Koledar s prostimi termini v realnem času",
+        "SMS opomnik dan pred terminom",
+      ],
+      imageAlt: "Naročanje v salonu: izbira datuma in prostih ur",
+    },
+    {
+      id: "smarthome",
+      name: "Pametni dom",
+      tag: "Odprta koda",
+      body:
+        "Lastna nadzorna plošča za pametno hišo na telefonu in računalniku. Shelly, Tasmota, Tuya in Home Assistant naprave krmilite z enega mesta, tudi od zunaj prek lokalnega mostu.",
+      points: [
+        "Prostori, prizori in pripete naprave",
+        "Uvoz iz Tuya oblaka in Home Assistanta",
+        "Zaklep s PIN kodo in sinhronizacija med napravami",
+      ],
+      imageAlt: "Pametni dom: plošča z lučmi, vtičnicami, ograjo in temperaturo",
+    },
+    {
+      id: "blagajna",
+      name: "Blagajna",
+      tag: "Odprta koda",
+      body:
+        "Domače finance za dve osebi: prihodki, odhodki, prenosi med računi in varčevalni cilji. Mesečni pregled pokaže, koliko je ostalo, kam je šel denar in kdo je porabil.",
+      points: [
+        "Grafi zadnjih šestih mesecev in po kategorijah",
+        "Ponavljajoče postavke, kot so plača in položnice",
+        "Uvoz izpiska iz banke v obliki CSV",
+      ],
+      imageAlt: "Blagajna: mesečni pregled stanja, prihodkov in odhodkov",
+    },
   ],
   customTitle: "Potrebujete rešitev po meri?",
   customBody:
@@ -156,6 +221,71 @@ const en: SoftwareCopy = {
       points: ["RSVP, menu choice and allergies", "QR code to print on invitations", "Guest photo gallery and a response overview for the couple"],
       imageAlt: "Wedding organiser: the couple's page and RSVP on a phone",
     },
+    {
+      id: "securitydesk",
+      name: "SecurityDesk",
+      tag: "For security installers",
+      body:
+        "A platform for companies that design, install and service CCTV, alarm, fire and access control systems. Customers, sites and devices in one place, also in a desktop app.",
+      points: [
+        "CCTV design, floor plans and device lists",
+        "Service tickets, system handover and inventory",
+        "ConfigVault for configurations and FirmwareGuard for updates",
+      ],
+      imageAlt: "SecurityDesk: dashboard and device list in the desktop app",
+    },
+    {
+      id: "servis",
+      name: "Repair tracker",
+      tag: "For repair shops",
+      body:
+        "When customers drop off an item they get a link and follow the repair themselves. The shop moves the status and enters the price on a dashboard, and the customer gets a text when it is ready.",
+      points: [
+        "Five steps from drop-off to pickup",
+        "Public tracking page without login",
+        "Text message to the customer via Twilio",
+      ],
+      imageAlt: "Repair tracker: shop dashboard and repair status on a phone",
+    },
+    {
+      id: "frizer",
+      name: "Hair salon booking",
+      tag: "For hair salons",
+      body:
+        "A salon website with booking that needs no account. Customers pick a stylist, a service and a free slot, and staff manage appointments in the admin area.",
+      points: [
+        "Several stylists with their own services and hours",
+        "Calendar with live availability",
+        "Text reminder the day before",
+      ],
+      imageAlt: "Salon booking: picking a date and free time slots",
+    },
+    {
+      id: "smarthome",
+      name: "Smart home",
+      tag: "Open source",
+      body:
+        "A custom smart home dashboard for phone and computer. Control Shelly, Tasmota, Tuya and Home Assistant devices from one place, also remotely through a local bridge.",
+      points: [
+        "Rooms, scenes and pinned devices",
+        "Import from Tuya Cloud and Home Assistant",
+        "PIN lock and sync between devices",
+      ],
+      imageAlt: "Smart home: dashboard with lights, sockets, gate and temperature",
+    },
+    {
+      id: "blagajna",
+      name: "Household budget",
+      tag: "Open source",
+      body:
+        "Household finances for two: income, expenses, transfers between accounts and savings goals. The monthly overview shows what is left, where the money went and who spent it.",
+      points: [
+        "Charts for the last six months and by category",
+        "Recurring items such as salary and bills",
+        "Bank statement import from CSV",
+      ],
+      imageAlt: "Household budget: monthly balance, income and expenses",
+    },
   ],
   customTitle: "Need a custom solution?",
   customBody:
@@ -219,6 +349,71 @@ const de: SoftwareCopy = {
       points: ["Zusage, Menüwahl und Allergien", "QR-Code für die Einladungen", "Fotogalerie der Gäste und Übersicht für das Paar"],
       imageAlt: "Hochzeitsplaner: Seite des Paares und Zusage auf dem Handy",
     },
+    {
+      id: "securitydesk",
+      name: "SecurityDesk",
+      tag: "Für Sicherheitstechnik-Firmen",
+      body:
+        "Eine Plattform für Firmen, die Video-, Alarm-, Brandmelde- und Zutrittssysteme planen, installieren und warten. Kunden, Objekte und Geräte an einem Ort, auch als Desktop-App.",
+      points: [
+        "Videoplanung, Grundrisse und Gerätelisten",
+        "Servicetickets, Übergabe und Lager",
+        "ConfigVault für Konfigurationen und FirmwareGuard für Updates",
+      ],
+      imageAlt: "SecurityDesk: Übersicht und Geräteliste in der Desktop-App",
+    },
+    {
+      id: "servis",
+      name: "Reparatur-Tracker",
+      tag: "Für Werkstätten",
+      body:
+        "Bei der Abgabe erhält der Kunde einen Link und verfolgt die Reparatur selbst. Die Werkstatt ändert den Status und den Preis im Dashboard, der Kunde bekommt eine SMS, wenn alles fertig ist.",
+      points: [
+        "Fünf Schritte von der Annahme bis zur Abholung",
+        "Öffentliche Statusseite ohne Anmeldung",
+        "SMS an den Kunden über Twilio",
+      ],
+      imageAlt: "Reparatur-Tracker: Werkstatt-Dashboard und Status auf dem Handy",
+    },
+    {
+      id: "frizer",
+      name: "Terminbuchung für Friseure",
+      tag: "Für Friseursalons",
+      body:
+        "Eine Salon-Website mit Terminbuchung ohne Konto. Kunden wählen Friseur, Leistung und freien Termin, das Team verwaltet die Termine im Adminbereich.",
+      points: [
+        "Mehrere Friseure mit eigenen Leistungen und Zeiten",
+        "Kalender mit freien Terminen in Echtzeit",
+        "SMS-Erinnerung am Vortag",
+      ],
+      imageAlt: "Terminbuchung: Datum und freie Uhrzeiten wählen",
+    },
+    {
+      id: "smarthome",
+      name: "Smart Home",
+      tag: "Open Source",
+      body:
+        "Ein eigenes Smart-Home-Dashboard für Handy und Computer. Shelly-, Tasmota-, Tuya- und Home-Assistant-Geräte an einem Ort steuern, auch von unterwegs über eine lokale Bridge.",
+      points: [
+        "Räume, Szenen und angeheftete Geräte",
+        "Import aus Tuya Cloud und Home Assistant",
+        "PIN-Sperre und Synchronisierung zwischen Geräten",
+      ],
+      imageAlt: "Smart Home: Dashboard mit Lampen, Steckdosen, Tor und Temperatur",
+    },
+    {
+      id: "blagajna",
+      name: "Haushaltsbuch",
+      tag: "Open Source",
+      body:
+        "Haushaltsfinanzen für zwei: Einnahmen, Ausgaben, Umbuchungen und Sparziele. Die Monatsübersicht zeigt, was übrig ist, wohin das Geld ging und wer es ausgegeben hat.",
+      points: [
+        "Diagramme der letzten sechs Monate und nach Kategorie",
+        "Wiederkehrende Posten wie Gehalt und Rechnungen",
+        "Import von Kontoauszügen als CSV",
+      ],
+      imageAlt: "Haushaltsbuch: Monatsübersicht mit Stand, Einnahmen und Ausgaben",
+    },
   ],
   customTitle: "Brauchen Sie eine Lösung nach Maß?",
   customBody: "Wir entwickeln Webanwendungen, Kundenportale, Schnittstellen zwischen Systemen und Werkzeuge für Ihre Arbeit, von der Idee bis zum Start.",
@@ -279,6 +474,71 @@ const it: SoftwareCopy = {
       body: "Un sito per il matrimonio pronto in quindici minuti. Gli ospiti confermano la presenza, scelgono il menu e caricano le foto dopo la festa.",
       points: ["Conferma, scelta del menu e allergie", "Codice QR da stampare sugli inviti", "Galleria foto degli ospiti e riepilogo per gli sposi"],
       imageAlt: "Organizzatore di matrimoni: pagina della coppia e conferma di partecipazione sul telefono",
+    },
+    {
+      id: "securitydesk",
+      name: "SecurityDesk",
+      tag: "Per installatori di sicurezza",
+      body:
+        "Una piattaforma per le aziende che progettano, installano e assistono impianti di videosorveglianza, allarme, antincendio e controllo accessi. Clienti, siti e dispositivi in un unico posto, anche in un'app desktop.",
+      points: [
+        "Progettazione TVCC, planimetrie ed elenchi dispositivi",
+        "Ticket di assistenza, consegna impianto e magazzino",
+        "ConfigVault per le configurazioni e FirmwareGuard per gli aggiornamenti",
+      ],
+      imageAlt: "SecurityDesk: pannello e elenco dispositivi nell'app desktop",
+    },
+    {
+      id: "servis",
+      name: "Tracciamento riparazioni",
+      tag: "Per officine e laboratori",
+      body:
+        "Alla consegna il cliente riceve un link e segue da solo la riparazione. L'officina aggiorna stato e prezzo dal pannello e il cliente riceve un SMS quando è tutto pronto.",
+      points: [
+        "Cinque passi dalla consegna al ritiro",
+        "Pagina pubblica di tracciamento senza accesso",
+        "SMS al cliente tramite Twilio",
+      ],
+      imageAlt: "Tracciamento riparazioni: pannello dell'officina e stato sul telefono",
+    },
+    {
+      id: "frizer",
+      name: "Prenotazioni per parrucchieri",
+      tag: "Per saloni di parrucchiere",
+      body:
+        "Un sito per il salone con prenotazione senza registrazione. Il cliente sceglie parrucchiere, servizio e orario libero, il personale gestisce gli appuntamenti nell'area admin.",
+      points: [
+        "Più parrucchieri con servizi e orari propri",
+        "Calendario con disponibilità in tempo reale",
+        "Promemoria SMS il giorno prima",
+      ],
+      imageAlt: "Prenotazione salone: scelta della data e degli orari liberi",
+    },
+    {
+      id: "smarthome",
+      name: "Casa intelligente",
+      tag: "Open source",
+      body:
+        "Un pannello per la casa intelligente su telefono e computer. Dispositivi Shelly, Tasmota, Tuya e Home Assistant controllati da un unico posto, anche da remoto tramite un bridge locale.",
+      points: [
+        "Stanze, scenari e dispositivi fissati",
+        "Importazione da Tuya Cloud e Home Assistant",
+        "Blocco con PIN e sincronizzazione tra dispositivi",
+      ],
+      imageAlt: "Casa intelligente: pannello con luci, prese, cancello e temperatura",
+    },
+    {
+      id: "blagajna",
+      name: "Bilancio familiare",
+      tag: "Open source",
+      body:
+        "Finanze domestiche per due: entrate, uscite, trasferimenti tra conti e obiettivi di risparmio. Il riepilogo mensile mostra quanto resta, dove sono andati i soldi e chi li ha spesi.",
+      points: [
+        "Grafici degli ultimi sei mesi e per categoria",
+        "Voci ricorrenti come stipendio e bollette",
+        "Importazione dell'estratto conto in CSV",
+      ],
+      imageAlt: "Bilancio familiare: riepilogo mensile di saldo, entrate e uscite",
     },
   ],
   customTitle: "Vi serve una soluzione su misura?",
@@ -341,6 +601,71 @@ const hr: SoftwareCopy = {
       points: ["Potvrda dolaska, odabir menija i alergije", "QR kod za ispis na pozivnice", "Galerija fotografija gostiju i pregled odgovora za par"],
       imageAlt: "Organizator vjenčanja: stranica para i potvrda dolaska na mobitelu",
     },
+    {
+      id: "securitydesk",
+      name: "SecurityDesk",
+      tag: "Za tvrtke u tehničkoj zaštiti",
+      body:
+        "Platforma za tvrtke koje projektiraju, ugrađuju i servisiraju videonadzor, protuprovalne, protupožarne i pristupne sustave. Kupci, objekti i uređaji na jednom mjestu, i u desktop aplikaciji.",
+      points: [
+        "Projektiranje videonadzora, tlocrti i popis uređaja",
+        "Servisni zahtjevi, primopredaja sustava i skladište",
+        "ConfigVault za konfiguracije i FirmwareGuard za ažuriranja",
+      ],
+      imageAlt: "SecurityDesk: nadzorna ploča i popis uređaja u desktop aplikaciji",
+    },
+    {
+      id: "servis",
+      name: "Praćenje servisa",
+      tag: "Za servisne radionice",
+      body:
+        "Kupac pri predaji dobiva poveznicu i sam prati gdje je popravak. Radionica u nadzornoj ploči mijenja status i upisuje cijenu, a kupac dobiva SMS kad je predmet spreman.",
+      points: [
+        "Pet koraka od zaprimanja do preuzimanja",
+        "Javna stranica za praćenje bez prijave",
+        "SMS obavijest kupcu putem Twilija",
+      ],
+      imageAlt: "Praćenje servisa: ploča radionice i status popravka na mobitelu",
+    },
+    {
+      id: "frizer",
+      name: "Naručivanje u frizerskom salonu",
+      tag: "Za frizerske salone",
+      body:
+        "Web stranica salona s naručivanjem bez registracije. Kupac bira frizera, uslugu i slobodan termin, a osoblje termine pregledava i uređuje u administraciji.",
+      points: [
+        "Više frizera s vlastitim uslugama i radnim vremenom",
+        "Kalendar sa slobodnim terminima u stvarnom vremenu",
+        "SMS podsjetnik dan prije termina",
+      ],
+      imageAlt: "Naručivanje u salonu: odabir datuma i slobodnih termina",
+    },
+    {
+      id: "smarthome",
+      name: "Pametna kuća",
+      tag: "Otvoreni kod",
+      body:
+        "Vlastita nadzorna ploča za pametnu kuću na mobitelu i računalu. Shelly, Tasmota, Tuya i Home Assistant uređaji upravljaju se s jednog mjesta, i izvana preko lokalnog mosta.",
+      points: [
+        "Prostorije, scene i prikvačeni uređaji",
+        "Uvoz iz Tuya oblaka i Home Assistanta",
+        "Zaključavanje PIN-om i sinkronizacija među uređajima",
+      ],
+      imageAlt: "Pametna kuća: ploča sa svjetlima, utičnicama, ogradom i temperaturom",
+    },
+    {
+      id: "blagajna",
+      name: "Kućni budžet",
+      tag: "Otvoreni kod",
+      body:
+        "Kućne financije za dvoje: prihodi, rashodi, prijenosi između računa i ciljevi štednje. Mjesečni pregled pokazuje što je ostalo, kamo je otišao novac i tko ga je potrošio.",
+      points: [
+        "Grafovi zadnjih šest mjeseci i po kategorijama",
+        "Ponavljajuće stavke poput plaće i računa",
+        "Uvoz bankovnog izvoda u CSV obliku",
+      ],
+      imageAlt: "Kućni budžet: mjesečni pregled stanja, prihoda i rashoda",
+    },
   ],
   customTitle: "Trebate rješenje po mjeri?",
   customBody: "Razvijamo web aplikacije, portale za klijente, povezivanje sustava i alate za vaš posao, od ideje do pokretanja.",
@@ -370,4 +695,17 @@ export const SOFTWARE_LINKS: Record<SoftwareId, { open?: string; source?: string
     source: "https://github.com/MaliHorvat/porocni_organizator",
     image: "/img/sw/poroka.webp",
   },
+  securitydesk: {
+    open: "https://securitydesk.visionone.si",
+    source: "https://github.com/MaliHorvat/SecurityDesk",
+    image: "/img/sw/securitydesk.webp",
+  },
+  servis: {
+    open: "https://status-servisov.visionone.si",
+    source: "https://github.com/MaliHorvat/status_servisov",
+    image: "/img/sw/servis.webp",
+  },
+  frizer: { source: "https://github.com/MaliHorvat/visionone_frizer", image: "/img/sw/frizer.webp" },
+  smarthome: { source: "https://github.com/MaliHorvat/smart-home.visionone.si", image: "/img/sw/smart-home.webp" },
+  blagajna: { source: "https://github.com/MaliHorvat/blagajna.visionone.si", image: "/img/sw/blagajna.webp" },
 };
