@@ -48,7 +48,7 @@ export const de: SiteCopy = {
     primary: "Angebot anfordern",
     secondary: "Leistungen",
     facts: ["Besichtigung und Angebot kostenlos", "Dokumentation bei der Übergabe", "Regelmäßige Wartung nach der Montage"],
-    imageAlt: "VisionOne VMS: Live-Bild der Kameras im Browser",
+    imageAlt: "Überwachungskameras an einer Fassade, Kamerabilder in VisionOne VMS und Programmcode",
   },
   home: {
     servicesTitle: "Leistungen",
