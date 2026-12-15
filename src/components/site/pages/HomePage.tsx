@@ -13,8 +13,26 @@ export function HomePage({ locale }: { locale: Locale }) {
   return (
     <>
       <section className="s-hero s-on-dark">
-        <div className="s-hero-media">
-          <img src="/img/foto/kamere.webp" alt={t.hero.imageAlt} width={1400} height={934} fetchPriority="high" />
+        <div className="s-hero-visual">
+          <div className="s-hero-stage">
+            <div className="s-hero-screen">
+              <img src="/img/sw/vms-view.webp" alt={t.hero.imageAlt} width={1600} height={1000} fetchPriority="high" />
+              <span className="s-hero-scan" aria-hidden="true" />
+            </div>
+            <div className="s-hero-chip chip-rec" aria-hidden="true">
+              <i className="dot red" /> REC · 4K
+            </div>
+            <div className="s-hero-chip chip-online" aria-hidden="true">
+              <i className="dot green" /> 356 / 356 online
+            </div>
+            <div className="s-hero-chip chip-shield" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+              24/7
+            </div>
+          </div>
         </div>
         <div className="s-wrap">
           <div className="s-hero-text">

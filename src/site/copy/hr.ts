@@ -33,7 +33,7 @@ export const hr: SiteCopy = {
     primary: "Zatražite ponudu",
     secondary: "Područja rada",
     facts: ["Besplatan obilazak i ponuda", "Dokumentacija pri predaji sustava", "Redovito održavanje nakon montaže"],
-    imageAlt: "Vanjske sigurnosne kamere na fasadi objekta",
+    imageAlt: "VisionOne VMS: slika kamera uživo u pregledniku",
   },
   home: {
     servicesTitle: "Područja rada",

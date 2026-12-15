@@ -33,7 +33,7 @@ export const it: SiteCopy = {
     primary: "Richiedi un preventivo",
     secondary: "I nostri servizi",
     facts: ["Sopralluogo e preventivo gratuiti", "Documentazione alla consegna", "Manutenzione regolare dopo l'installazione"],
-    imageAlt: "Telecamere esterne sulla facciata di un edificio",
+    imageAlt: "VisionOne VMS: immagini live delle telecamere nel browser",
   },
   home: {
     servicesTitle: "I nostri servizi",

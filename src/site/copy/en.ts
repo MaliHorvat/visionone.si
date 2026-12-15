@@ -48,7 +48,7 @@ export const en: SiteCopy = {
     primary: "Request a quote",
     secondary: "Our services",
     facts: ["Free site survey and quote", "Documentation at handover", "Regular maintenance after installation"],
-    imageAlt: "Outdoor security cameras on a building facade",
+    imageAlt: "VisionOne VMS: live camera view in the browser",
   },
   home: {
     servicesTitle: "Our services",
